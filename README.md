@@ -5,7 +5,7 @@ Saves, votes, likes, dislikes and reactions between [Laravel Go](https://go.lara
 ## Requirements
 
 - Go 1.27 or newer
-- `go.laravel.com` 0.1, with a database driver
+- `go.laravel.com` v0.2, with a database driver
 - Models whose key is an integer
 
 ## Installation
